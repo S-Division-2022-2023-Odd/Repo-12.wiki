@@ -1,0 +1,1 @@
+Design a semi automatic,user friendly,portable wire cutting and stripping machine which cuts 20 wires per minute and weighs about 1.5 kilograms with volume of 2*2*2 and power consumption being 20 watts,which should sense,cut and strip the wire according to user friendly
