@@ -1,6 +1,6 @@
 # MOTOR SIZING
 
-For our course projec DC motor and 1 servo motor is required.
+For our course project  1 DC motor and 1 servo motor is required.
 
 *T= μ x M x g x D/2 η Here,
 
